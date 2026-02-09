@@ -1,0 +1,17 @@
+package com.redis.Redis.Demo.Tinder;
+
+public class Profile {
+    private String id;
+    private double latitude;
+    private double longitude;
+
+    public Profile(String id, double latitude, double longitude) {
+        this.id = id;
+        this.latitude = latitude;
+        this.longitude = longitude;
+    }
+
+    public String getId() { return id; }
+    public double getLatitude() { return latitude; }
+    public double getLongitude() { return longitude; }
+}
